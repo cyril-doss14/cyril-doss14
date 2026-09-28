@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I’m Cyril 👋
 
-<!--
-**cyril-doss14/cyril-doss14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an MSc Data Science graduate from the University of Surrey, based in Croydon, UK. I build practical machine learning, data analytics and MLOps projects with a focus on measurable results and reproducible workflows.
 
-Here are some ideas to get you started:
+## Technical focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Machine learning:** PyTorch, deep learning, computer vision and multi-task learning
+- **Data and analytics:** Python, SQL, data cleaning, exploratory analysis, feature engineering and Power BI
+- **MLOps and deployment:** Docker, Kubernetes, Jenkins and Terraform
+
+## Selected work
+
+### Multi-Task Medical Image Classification
+Built a CTAN-based PyTorch framework across six MedMNIST v2 datasets. Compared single-task and multi-task models using accuracy, F1 and ROC-AUC, and evaluated ResNet18, Vision Transformers, DINOv2, BioMedCLIP and MONAI approaches.
+
+### Sign2Speech
+Developed a CNN-LSTM gesture-recognition system trained on more than 50,000 video frames, achieving 94% accuracy with sub-500 ms gesture-to-speech inference.
+
+### Machine Learning Deployment Pipeline
+Built an automated deployment workflow using Docker, Kubernetes, Jenkins and Terraform, reducing deployment time by 70%.
+
+## Career focus
+
+I’m open to Data Analyst, Data Scientist and Junior Machine Learning Engineer opportunities in the UK.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/cyril-doss-i-/)
