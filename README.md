@@ -1,41 +1,27 @@
-# Hi, I’m Cyril 👋
+# Cyril Doss Isac Joseph
 
-I’m an MSc Data Science graduate from the University of Surrey, based in Croydon, UK. I build practical machine learning, data analytics and MLOps projects with a focus on measurable results and reproducible workflows.
+**Data engineering · Python, SQL, Spark and cloud pipelines**
 
-## Technical focus
+I’m a University of Surrey MSc Data Science graduate based in London. At PiSence Technologies, I built PySpark pipelines for multi-terabyte workloads and automated migrations to BigQuery with Apache Airflow. My public projects show how I test data, compare models and document the results.
 
-- **Machine learning:** PyTorch, deep learning, computer vision and multi-task learning
-- **Data and analytics:** Python, SQL, data cleaning, exploratory analysis, feature engineering and Power BI
-- **MLOps and deployment:** Docker, Kubernetes, Jenkins and Terraform
+## Featured projects
 
-## Selected work
-
-### Multi-Task Medical Image Classification
-Built a CTAN-based PyTorch framework across six MedMNIST v2 datasets. Compared single-task and multi-task models using accuracy, F1 and ROC-AUC, and evaluated ResNet18, Vision Transformers, DINOv2, BioMedCLIP and MONAI approaches.
-
-### Sign2Speech
-Developed a CNN-LSTM gesture-recognition system trained on more than 50,000 video frames, achieving 94% accuracy with sub-500 ms gesture-to-speech inference.
-
-### Machine Learning Deployment Pipeline
-Built an automated deployment workflow using Docker, Kubernetes, Jenkins and Terraform, reducing deployment time by 70%.
-
-## Data science projects
-
-| Project | What it does |
+| Project | What to look at |
 |---|---|
-| [RAG assistant you can evaluate](https://github.com/cyril-doss14/rag-assistant-eval) | Hybrid retrieval over GOV.UK guidance, measured with hit rate, MRR and an LLM judge; FastAPI + Docker |
-| [Card-fraud detector with drift checks](https://github.com/cyril-doss14/card-fraud-drift-detector) | LightGBM on 284k transactions, threshold chosen by cost, PSI drift report |
-| [Claims pricing: GLM vs GBM](https://github.com/cyril-doss14/motor-claims-glm-vs-gbm) | Poisson GLM against LightGBM on 678k French motor policies; deviance, Gini, lift |
-| [PySpark pipeline with Airflow](https://github.com/cyril-doss14/pyspark-airflow-pipeline) | Monthly NYC taxi pipeline: Spark, partitioned Parquet, quality gate, Airflow DAG |
-| [UK rail dbt warehouse](https://github.com/cyril-doss14/uk-rail-dbt-warehouse) | dbt + DuckDB staging and marts with tests, Power BI on top |
-| [Grocery demand forecasting](https://github.com/cyril-doss14/grocery-demand-forecasting) | Horizon-safe LightGBM vs seasonal naive, with stock-out cost |
-| [A/B test analysis kit](https://github.com/cyril-doss14/ab-test-analysis-kit) | SRM, power, CUPED, bootstrap and a decision memo |
-| [Job and CV matching model](https://github.com/cyril-doss14/job-cv-matcher) | TF-IDF vs embeddings, recall@k and NDCG |
-| [Accented speech recognition](https://github.com/cyril-doss14/accented-asr-whisper) | Whisper fine-tuned on EdAcc, WER by accent |
-| [Ledger reconciliation](https://github.com/cyril-doss14/ledger-reconciliation) | Tested reconciliation pipeline with a UK VAT-return table |
+| [Ledger reconciliation](https://github.com/cyril-doss14/ledger-reconciliation#results) | A Python reconciliation pipeline that detected all **51 seeded discrepancies** across 2,000 synthetic ledger rows and 1,999 report rows. |
+| [PySpark and Airflow pipeline](https://github.com/cyril-doss14/pyspark-airflow-pipeline#results) | A monthly NYC taxi pipeline that read **2.96M trips** and retained **2.83M** after cleaning. The January run covered all 31 days and passed the data-quality checks. |
+| [UK rail dbt warehouse](https://github.com/cyril-doss14/uk-rail-dbt-warehouse#results) | DuckDB and dbt models for **31,653 sample journeys**. Six models, 15 passing data tests and a dashboard preview. |
 
-## Career focus
+## Applied AI and analytics
 
-I’m open to Data Analyst, Data Scientist and Junior Machine Learning Engineer opportunities in the UK.
+| Project | Benchmark |
+|---|---|
+| [RAG retrieval evaluation](https://github.com/cyril-doss14/rag-assistant-eval#results) | Compared keyword, embedding and hybrid retrieval. BM25 and hybrid found the expected source in the top five for **12/12 questions**. |
+| [Card fraud and drift](https://github.com/cyril-doss14/card-fraud-drift-detector#results) | LightGBM increased PR-AUC from **0.744 to 0.777** versus logistic regression. The report shows where the validation-tuned alert threshold lost on held-out cost. |
+| [Motor claims modelling](https://github.com/cyril-doss14/motor-claims-glm-vs-gbm#results) | Compared a Poisson GLM and boosted trees. Held-out deviance fell from **0.593 to 0.572** on 135,633 policies. |
+| [Grocery demand forecasting](https://github.com/cyril-doss14/grocery-demand-forecasting#results) | LightGBM reduced RMSLE from **0.596 to 0.292** against a seasonal baseline in a 16-day-ahead backtest. |
+| [A/B test analysis](https://github.com/cyril-doss14/ab-test-analysis-kit#results) | Analysed **90,189 players** and flagged a sample-ratio mismatch before recommending a rollout decision. |
+| [Job–CV ranking](https://github.com/cyril-doss14/job-cv-matcher#results) | Compared TF-IDF, embeddings and hybrid retrieval on **1,998 ads and 1,805 CVs**, using job-family labels as a proxy for relevance. |
+| [Accented speech recognition](https://github.com/cyril-doss14/accented-asr-whisper#results) | Tested Whisper Tiny before and after fine-tuning on **80 held-out clips**. The README reports the accent imbalance and the limits of the comparison. |
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/cyril-doss-i-/)
