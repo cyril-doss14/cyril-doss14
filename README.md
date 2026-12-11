@@ -21,18 +21,18 @@ Built an automated deployment workflow using Docker, Kubernetes, Jenkins and Ter
 
 ## Data science projects
 
-| Project | What it does |
+| Project | Result |
 |---|---|
-| [RAG assistant you can evaluate](https://github.com/cyril-doss14/rag-assistant-eval) | Hybrid retrieval over GOV.UK guidance, measured with hit rate, MRR and an LLM judge; FastAPI + Docker |
-| [Card-fraud detector with drift checks](https://github.com/cyril-doss14/card-fraud-drift-detector) | LightGBM on 284k transactions, threshold chosen by cost, PSI drift report |
-| [Claims pricing: GLM vs GBM](https://github.com/cyril-doss14/motor-claims-glm-vs-gbm) | Poisson GLM against LightGBM on 678k French motor policies; deviance, Gini, lift |
-| [PySpark pipeline with Airflow](https://github.com/cyril-doss14/pyspark-airflow-pipeline) | Monthly NYC taxi pipeline: Spark, partitioned Parquet, quality gate, Airflow DAG |
-| [UK rail dbt warehouse](https://github.com/cyril-doss14/uk-rail-dbt-warehouse) | dbt + DuckDB staging and marts with tests, Power BI on top |
-| [Grocery demand forecasting](https://github.com/cyril-doss14/grocery-demand-forecasting) | Horizon-safe LightGBM vs seasonal naive, with stock-out cost |
-| [A/B test analysis kit](https://github.com/cyril-doss14/ab-test-analysis-kit) | SRM, power, CUPED, bootstrap and a decision memo |
-| [Job and CV matching model](https://github.com/cyril-doss14/job-cv-matcher) | TF-IDF vs embeddings, recall@k and NDCG |
-| [Accented speech recognition](https://github.com/cyril-doss14/accented-asr-whisper) | Whisper fine-tuned on EdAcc, WER by accent |
-| [Ledger reconciliation](https://github.com/cyril-doss14/ledger-reconciliation) | Tested reconciliation pipeline with a UK VAT-return table |
+| [Grocery demand forecasting](https://github.com/cyril-doss14/grocery-demand-forecasting) | LightGBM halves RMSLE vs seasonal naive (0.596 → 0.292) and cuts stock-out + waste cost by 32% |
+| [Claims pricing: GLM vs GBM](https://github.com/cyril-doss14/motor-claims-glm-vs-gbm) | 135k held-out policies: Gini 0.31 (Poisson GLM) → 0.36 (LightGBM), both balanced to within 0.5% of actual claims |
+| [PySpark pipeline with Airflow](https://github.com/cyril-doss14/pyspark-airflow-pipeline) | 2.8M NYC taxi trips a month through Spark, partitioned Parquet, a quality gate and an Airflow DAG |
+| [RAG assistant you can evaluate](https://github.com/cyril-doss14/rag-assistant-eval) | Hybrid retrieval over GOV.UK guidance: hit@5 = 1.00 on a labelled question set; FastAPI + Docker |
+| [UK rail dbt warehouse](https://github.com/cyril-doss14/uk-rail-dbt-warehouse) | dbt + DuckDB over 31,653 journeys; found Liverpool → Euston on time only 20% of the time |
+| [A/B test analysis kit](https://github.com/cyril-doss14/ab-test-analysis-kit) | Caught a sample-ratio mismatch (p = 0.009) before calling a 7-day retention drop of 0.8 pts |
+| [Card-fraud detector with drift checks](https://github.com/cyril-doss14/card-fraud-drift-detector) | LightGBM PR-AUC 0.78 at a 0.17% fraud rate, cost-based alert threshold, PSI drift report |
+| [Job and CV matching model](https://github.com/cyril-doss14/job-cv-matcher) | Hybrid TF-IDF + embeddings: NDCG@10 0.71 ranking 1,805 CVs against 1,998 job ads |
+| [Ledger reconciliation](https://github.com/cyril-doss14/ledger-reconciliation) | Tested pipeline that catches every planted break type and builds a UK VAT-return table |
+| [Accented speech recognition](https://github.com/cyril-doss14/accented-asr-whisper) | Whisper fine-tuned on EdAcc, WER by accent (in progress) |
 
 ## Career focus
 
